@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T12:31:35.004046",
+  "last_updated": "2026-12-27T21:48:43.727742",
   "events": [
     {
       "title": "Crooklyn. 1994. Directed by Spike Lee",
@@ -3094,14 +3094,14 @@
     "total_events": 193,
     "scraping_method": "integrated",
     "museums_scraped": [
-      "met",
-      "explorers",
-      "the-new-york-historical-society",
+      "the-poetry-society-of-new-york",
       "moma",
       "rizzoli-bookstore",
-      "womens-history",
+      "the-new-york-historical-society",
+      "explorers",
+      "met",
       "asia-society",
-      "the-poetry-society-of-new-york"
+      "womens-history"
     ]
   }
 }
